@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumen Quay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="yard" width="1280" height="720"></canvas>
+  <header id="topbar">
+    <h1 id="title">Lumen Quay</h1>
+    <nav id="plans" aria-label="Blueprints">
+      <button type="button" data-plan="skiff">Skiff</button>
+      <button type="button" data-plan="tower">Tower</button>
+      <button type="button" data-plan="span">Span</button>
+      <button type="button" data-plan="kite">Kite</button>
+    </nav>
+    <nav id="trials" aria-label="Trials">
+      <button type="button" data-trial="ferry">Ferry</button>
+      <button type="button" data-trial="beacon">Beacon</button>
+      <button type="button" data-trial="break">Break</button>
+    </nav>
+    <button type="button" id="sweep">Sweep</button>
+    <button type="button" id="tide">Tide held</button>
+    <button type="button" id="gravity">Dock g</button>
+    <button type="button" id="mute" data-muted="0">Sound on</button>
+    <p id="tally">0 parts</p>
+  </header>
+  <aside id="toolbar" aria-label="Spawn parts">
+    <h2 id="spawn-title">Spawn</h2>
+    <p id="spawn-note">Build, then release the tide.</p>
+    <button type="button" class="tool" data-tool="hand"><i class="swatch swatch-hand"></i><span>Hand</span></button>
+    <button type="button" class="tool" data-tool="rib"><i class="swatch swatch-oak"></i><span>Oak rib</span></button>
+    <button type="button" class="tool" data-tool="plate"><i class="swatch swatch-brass"></i><span>Brass plate</span></button>
+    <button type="button" class="tool" data-tool="cork"><i class="swatch swatch-cork"></i><span>Cork float</span></button>
+    <button type="button" class="tool" data-tool="keel"><i class="swatch swatch-lead"></i><span>Lead keel</span></button>
+    <button type="button" class="tool" data-tool="glass"><i class="swatch swatch-glass"></i><span>Glass pane</span></button>
+    <button type="button" class="tool" data-tool="ember"><i class="swatch swatch-ember"></i><span>Ember jet</span></button>
+    <button type="button" class="tool" data-tool="wick"><i class="swatch swatch-wick"></i><span>Wick lantern</span></button>
+    <button type="button" class="tool" data-tool="lash"><i class="swatch swatch-rope"></i><span>Hemp lash</span></button>
+    <button type="button" class="tool" data-tool="pin"><i class="swatch swatch-pin"></i><span>Brass pin</span></button>
+    <button type="button" class="tool" data-tool="winch"><i class="swatch swatch-winch"></i><span>Winch</span></button>
+    <button type="button" class="tool" data-tool="spike"><i class="swatch swatch-spike"></i><span>Quay spike</span></button>
+    <button type="button" class="tool" data-tool="pry"><i class="swatch swatch-pry"></i><span>Pry</span></button>
+  </aside>
+  <footer id="hint"></footer>
+  <div id="plaque" role="status">
+    <p class="kicker"></p>
+    <h3></h3>
+    <p class="detail"></p>
+  </div>
+  <script type="module" src="src/boot.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+:root {
+  color: #f3e6cf;
+  background: #12141c;
+  font-family: "Liberation Sans", "DejaVu Sans", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #12141c;
+}
+
+button, p, h1, h2 { font: inherit; }
+
+button {
+  color: #f3e6cf;
+  background: transparent;
+  border: 1px solid rgba(226, 181, 106, 0.45);
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+button:hover { border-color: #f0d7a4; }
+
+button.selected, #tide.live {
+  background: #e2b56a;
+  color: #24180d;
+  border-color: #f2d9a4;
+}
+
+#yard {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+  background: #12141c;
+}
+
+#topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 3;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 10px;
+  background: rgba(14, 16, 24, 0.94);
+  border-bottom: 1px solid rgba(226, 181, 106, 0.5);
+  overflow: hidden;
+}
+
+#title {
+  margin: 0 8px 0 0;
+  font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 0.04em;
+  color: #f4e2bc;
+  white-space: nowrap;
+}
+
+#plans, #trials { display: flex; gap: 4px; }
+
+#tally {
+  margin: 0 0 0 auto;
+  font-size: 12px;
+  color: #f0d7a4;
+  white-space: nowrap;
+}
+
+#toolbar {
+  position: fixed;
+  z-index: 3;
+  top: 54px;
+  left: 8px;
+  bottom: 36px;
+  width: 158px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 8px;
+  background: rgba(16, 18, 26, 0.94);
+  border: 1px solid rgba(226, 181, 106, 0.55);
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+#spawn-title {
+  margin: 0;
+  font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif;
+  font-size: 22px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f4e2bc;
+}
+
+#spawn-note {
+  margin: 0 0 4px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: #d9c7a2;
+}
+
+.tool {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  text-align: left;
+  padding: 0 6px;
+  font-size: 13px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  display: inline-block;
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  flex: none;
+}
+
+.swatch-hand { background: #f3e6cf; }
+.swatch-oak { background: #8d5a34; }
+.swatch-brass { background: #d4a45a; }
+.swatch-cork { background: #c6a36a; }
+.swatch-lead { background: #4e5561; }
+.swatch-glass { background: #b7e4ea; }
+.swatch-ember { background: #e2582a; }
+.swatch-wick { background: #f2c56b; }
+.swatch-rope { background: #c8b48a; }
+.swatch-pin { background: #e0b15c; }
+.swatch-winch { background: #f0d7a2; }
+.swatch-spike { background: #8d8374; }
+.swatch-pry { background: #8c3d32; }
+
+#hint {
+  position: fixed;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 28px;
+  margin: 0;
+  padding: 6px 12px;
+  background: rgba(14, 16, 24, 0.94);
+  border-top: 1px solid rgba(226, 181, 106, 0.4);
+  color: #f0e2c8;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#plaque {
+  position: fixed;
+  z-index: 4;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  min-width: 420px;
+  max-width: 640px;
+  padding: 12px 22px 16px;
+  text-align: center;
+  pointer-events: none;
+  background: rgba(22, 16, 12, 0.88);
+  border: 2px solid #e2b56a;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+}
+
+#plaque.show { display: block; }
+
+#plaque .kicker {
+  margin: 0;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #e2b56a;
+}
+
+#plaque h3 {
+  margin: 2px 0 4px;
+  font-family: "Liberation Serif", "DejaVu Serif", Georgia, serif;
+  font-size: 42px;
+  color: #f8edd8;
+}
+
+#plaque .detail {
+  margin: 0;
+  font-size: 15px;
+  color: #f0e2c8;
+}
